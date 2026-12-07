@@ -16,6 +16,7 @@ Math PhD student at UC Riverside, advised by [Maziar Raissi](https://maziarraiss
 | Repository | What it is |
 |---|---|
 | [Backtrader-Bench](https://github.com/rzhao999/Backtrader-Bench) | Benchmark and mining pipeline for LLM agents on algorithmic-trading backtests. Includes the 160-question pool and the balanced 30-question set. |
+| [credit-equity-desk](https://github.com/rzhao999/credit-equity-desk) | Interactive dashboard ([live demo](https://rzhao999.github.io/credit-equity-desk/)) for an LLM-agent signal research desk: 51 signals written and tested across US stocks and credit-vs-equity with sealed out-of-sample data, look-ahead checks, and multiple-testing controls. |
 | [MICCAI2023SurgToolLoc](https://github.com/rzhao999/MICCAI2023SurgToolLoc) | Team ANL-Surg's YOLOv8 and SAM pipeline for the MICCAI 2023 SurgToolLoc challenge. |
 | [easy-meeting-notes](https://github.com/rzhao999/easy-meeting-notes) | Menu bar app for macOS that records meetings, transcribes them on the Mac with whisper.cpp, and saves Markdown notes with action items. No bot joins the call. Beta. |
 
