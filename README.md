@@ -18,7 +18,17 @@ Math PhD student at UC Riverside, advised by [Maziar Raissi](https://maziarraiss
 | [Backtrader-Bench](https://github.com/rzhao999/Backtrader-Bench) | Benchmark and mining pipeline for LLM agents on algorithmic-trading backtests. Includes the 160-question pool and the balanced 30-question set. |
 | [credit-equity-desk](https://github.com/rzhao999/credit-equity-desk) | Interactive dashboard ([live demo](https://rzhao999.github.io/credit-equity-desk/)) for an LLM-agent signal research desk: 51 signals written and tested across US stocks and credit-vs-equity with sealed out-of-sample data, look-ahead checks, and multiple-testing controls. |
 | [MICCAI2023SurgToolLoc](https://github.com/rzhao999/MICCAI2023SurgToolLoc) | Team ANL-Surg's YOLOv8 and SAM pipeline for the MICCAI 2023 SurgToolLoc challenge. |
-| [easy-meeting-notes](https://github.com/rzhao999/easy-meeting-notes) | Menu bar app for macOS that records meetings, transcribes them on the Mac with whisper.cpp, and saves Markdown notes with action items. No bot joins the call. Beta. |
+
+## GlassBox Lab
+
+I also run [GlassBox Lab](https://github.com/glassboxlab), a small open-source studio making transparent tools for people who build with AI coding agents.
+
+| Repository | What it is |
+|---|---|
+| [context-xray](https://github.com/glassboxlab/context-xray) | Local flamegraph of what fills an agent's context window (Claude Code, Codex, Antigravity), with the tokens you could cut. |
+| [agent-roster](https://github.com/glassboxlab/agent-roster) | One board for every coding-agent terminal: which are working, which wait on you, and a jump to each. |
+| [demo-director](https://github.com/glassboxlab/demo-director) | Scripted screen recordings for READMEs: cursor, zoom and captions, exported as MP4 and a GIF under 8 MB. |
+| [easy-meeting-notes](https://github.com/glassboxlab/easy-meeting-notes) | Menu bar app for macOS that records meetings, transcribes them on the Mac with whisper.cpp, and saves Markdown notes with action items. No bot joins the call. Beta. |
 
 ## Background
 
